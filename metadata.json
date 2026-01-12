@@ -1,0 +1,5 @@
+{
+  "name": "RummyScore",
+  "description": "A smart score-keeping application for Rummikub.",
+  "requestFramePermissions": []
+}
